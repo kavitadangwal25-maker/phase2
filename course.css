@@ -1,0 +1,147 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  overflow: hidden;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #f4f6f8;
+  color: #333;
+  display: flex;
+  flex-direction: column;
+}
+
+
+.container {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+
+h1 {
+  background-color: #0052cc;
+  color: white;
+  text-align: center;
+  padding: 20px 10px;
+  font-size: 2em;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+  flex-shrink: 0;
+}
+
+
+.navbar {
+  background-color: #003b8e;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+  flex-shrink: 0;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.navbar li {
+  margin: 0;
+}
+
+.navbar a {
+  display: block;
+  padding: 14px 25px;
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: background-color 0.3s;
+}
+
+.navbar a:hover,
+.navbar a.active {
+  background-color: #0059e0;
+}
+
+
+.intro {
+  text-align: center;
+  background-color: #ffffff;
+  width: 85%;
+  max-width: 800px;
+  margin: 20px auto 10px;
+  padding: 15px 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  line-height: 1.6;
+  font-size: 1.05em;
+}
+
+
+.main-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.main-content h2 {
+  color: #004aad;
+  margin-bottom: 10px;
+}
+
+.main-content ul {
+  list-style-type: square;
+  background-color: #ffffff;
+  border-radius: 10px;
+  padding: 20px 30px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.main-content li {
+  margin: 8px 0;
+  font-size: 1.05em;
+}
+
+
+.footer {
+  background-color: #003580;
+  color: white;
+  text-align: center;
+  padding: 30px 0; 
+  font-size: 0.9em;
+  flex-shrink: 0;
+}
+
+
+@media (max-width: 700px) {
+  h1 {
+    font-size: 1.6em;
+    padding: 15px;
+  }
+
+  .navbar a {
+    padding: 10px 15px;
+    font-size: 0.9em;
+  }
+
+  .intro {
+    width: 90%;
+    font-size: 0.95em;
+    padding: 12px 18px;
+  }
+
+  .main-content ul {
+    width: 90%;
+    padding: 15px;
+  }
+
+  .footer {
+    font-size: 0.8em;
+    padding: 10px 0;
+  }
+}
